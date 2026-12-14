@@ -11,7 +11,14 @@ ROOT=Path(__file__).resolve().parents[1]
 def run(label, command, cwd):
     result=subprocess.run(command,cwd=cwd,capture_output=True,text=True)
     output=(result.stdout+"\n"+result.stderr).strip()
-    return {"name":label,"command":" ".join(command),"exit_code":result.returncode,"passed":result.returncode==0,"output":output[-5000:]}
+    # Keep the checked-in report portable instead of recording machine-specific paths.
+    output=output.replace(str(ROOT), ".").replace(str(ROOT).replace("\\", "/"), ".")
+    python_dir=str(Path(sys.executable).parent)
+    output=output.replace(python_dir, "<python>").replace(python_dir.replace("\\", "/"), "<python>")
+    report_command=command.copy()
+    if report_command[0] == sys.executable:
+        report_command[0] = "python"
+    return {"name":label,"command":" ".join(report_command),"exit_code":result.returncode,"passed":result.returncode==0,"output":output[-5000:]}
 
 def main():
     python=sys.executable

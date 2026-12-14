@@ -1,11 +1,11 @@
 {
   "method": "Count nonblank source lines; omit standalone comment lines. Runtime application includes FastAPI source, DRF product implementation, and shared frontend. DRF config/boilerplate, migrations, tests, scripts, generated assets, dependencies, caches, databases and README are separate or excluded.",
-  "total_application_loc": 1907,
+  "total_application_loc": 2214,
   "runtime_files": {
     "frontend/index.html": 1,
-    "frontend/src/App.jsx": 180,
+    "frontend/src/App.jsx": 179,
     "frontend/src/main.jsx": 5,
-    "frontend/src/style.css": 1259,
+    "frontend/src/style.css": 1567,
     "backend/fastapi_app/main.py": 237,
     "backend/drf_app/products/exceptions.py": 22,
     "backend/drf_app/products/models.py": 10,
@@ -31,11 +31,11 @@
       "note": "FastAPI main.py includes app setup and route code; DRF bucket includes product models, serializers, views and exception formatting."
     }
   },
-  "framework_configuration_and_scripts_loc": 257,
+  "framework_configuration_and_scripts_loc": 263,
   "configuration_files": {
     "scripts/benchmark.py": 127,
     "scripts/count_loc.py": 33,
-    "scripts/run_checks.py": 28,
+    "scripts/run_checks.py": 34,
     "backend/drf_app/manage.py": 6,
     "backend/drf_app/config/asgi.py": 4,
     "backend/drf_app/config/settings.py": 17,
