@@ -1,5 +1,9 @@
 # Django REST Framework vs FastAPI — API Forge
 
+**[Open the interactive GitHub Pages preview](https://gargdev07.github.io/drf-fastapi-comparison/)**
+
+The Pages preview provides a browser-based fallback for exploring the interface. Run the FastAPI and Django REST services locally using the setup instructions below to exercise the real APIs.
+
 An IMAD / third-year BTech ICA prototype comparing equivalent product APIs through one React + Vite interface. The supplied `api_forge.html` is the frontend design reference: its API Architects header, centered “Backend Showdown” hero and framework toggle, live endpoint catalog, side-by-side code examples, benchmark and validation cards, research notes, and documentation panel are now implemented as the working React page. React owns the interactions so the product catalog, CRUD, backend switch, import, measurements, and test results use the real project APIs and reports. Hard-coded sample benchmark claims and misleading async labels from the static reference were replaced with measured report values and an accurate description of the synchronous implementation.
 
 ## Project brief and people
